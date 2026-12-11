@@ -90,36 +90,30 @@ Everything profiled for RealPage is published on APIs.io rather than in this rep
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/realpage/](https://apis.io/graphqls/realpage/realpage-graphql/)
-
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Realpage Domain Security](https://apis.io/security/realpage/realpage-domain-security/)
-- [Realpage Vulnerability Disclosure](https://apis.io/security/realpage/realpage-vulnerability-disclosure/)
+- [RealPage Domain Security](https://apis.io/security/realpage/realpage-domain-security/)
+- [RealPage Vulnerability Disclosure](https://apis.io/security/realpage/realpage-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Realpage Plans Pricing](https://apis.io/plans/realpage/realpage-plans-pricing/)
+- [RealPage Plans Pricing](https://apis.io/plans/realpage/realpage-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Realpage Rate Limits](https://apis.io/rate-limits/realpage/realpage-rate-limits/)
+- [RealPage Rate Limits](https://apis.io/rate-limits/realpage/realpage-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Realpage Finops](https://apis.io/finops/realpage/realpage-finops/)
+- [RealPage Finops](https://apis.io/finops/realpage/realpage-finops/)
 
 ## Where to find this API
 
@@ -137,18 +131,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 25.3** — emerging · rubric 0.24.0 · scored 2026-10-20
+**Kin Score 26.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 21.1 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 39.5 |
+| Access clarity | 46.8 |
 
-**Agent readiness 15.7** — agent-aware
+**Agent readiness 0.6** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -156,7 +150,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | served (partial credit) |
+| Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -167,10 +161,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | served (partial credit) |
+| Delegated Identity | — |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | yes |
+| Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 25.5** — Horizontal (data, software, accessibility, platform)
 
